@@ -7,3 +7,8 @@ Thumbs.db
 
 paper/
 .vscode/
+.env
+.qoder/
+
+__pycache__/
+*.pyc
